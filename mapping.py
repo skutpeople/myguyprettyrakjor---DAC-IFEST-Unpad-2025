@@ -203,3 +203,53 @@ TECH_STACK_CATEGORY = {
         "figma", "canva", "adobe photoshop", "adobe illustrator", "adobe xd", "ui/ux", "ui/ux design", "uikit", "draw.io"
     }
 }
+
+REGION_KEYWORDS = {
+    "bandung": "bandung",
+    "jakarta": "jakarta",
+    "jawa barat": "jawa barat",
+    "west java": "jawa barat",
+    "jawa timur": "jawa timur",
+    "east java": "jawa timur",
+    "tangerang selatan": "tangerang selatan",
+    "tanggerang selatan": "tangerang selatan",
+    "tangerang": "tangerang",
+    "bogor": "bogor",
+    "bekasi": "bekasi",
+    "semarang": "semarang",
+    "depok": "depok",
+    "surabaya": "surabaya",
+    "cimahi": "cimahi",
+    "cirebon": "cirebon",
+    "makassar": "makassar",
+    "sumatera": "sumatera",
+    "banten": "banten",
+    "sukabumi": "sukabumi",
+    "malang": "malang",
+    "medan": "medan",
+    "sulawesi": "sulawesi",
+}
+
+UMR_MAPPING = {
+    "jakarta": 5276007,
+    "bandung": 3857861,
+    "jawa barat": 2000000,
+    "jawa timur": 2150000,
+    "tangerang selatan": 4684376,
+    "tangerang": 4684376,
+    "bogor": 4637572,
+    "bekasi": 4987861,
+    "semarang": 3000000,
+    "depok": 4560000,
+    "surabaya": 4710000,
+    "cimahi": 3500000,
+    "cirebon": 2500000,
+    "makassar": 3385000,
+    "sumatera": 2700000,
+    "banten": 3000000,
+    "sukabumi": 3000000,
+    "malang": 3100000,
+    "medan": 3200000,
+    "sulawesi": 3100000,
+    "unknown": 3500000
+}
