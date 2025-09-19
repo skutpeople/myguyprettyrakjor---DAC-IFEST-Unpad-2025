@@ -253,3 +253,10 @@ UMR_MAPPING = {
     "sulawesi": 3100000,
     "unknown": 3500000
 }
+
+EDUCATION_LEVELS = {
+    "SMA/SMK": 1,
+    "D1/D2/D3": 2,
+    "S1": 3,
+    "S2": 4,
+}
