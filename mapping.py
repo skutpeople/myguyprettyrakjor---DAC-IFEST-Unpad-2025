@@ -145,3 +145,61 @@ REGENCY_TO_PROVINCE = {
     "probolinggo": "jawa timur","lumajang": "jawa timur","jember": "jawa timur","banyuwangi": "jawa timur","situbondo": "jawa timur",
     "bondowoso": "jawa timur","pacitan": "jawa timur",
 }
+
+TECH_STACK_CATEGORY = {
+    "javascript": {
+        "javascript", "java script", "js", "node", "node.js", "nodejs", "nest.js", "nest js",
+        "react", "reactjs", "react js", "react.js", "react query", "redux", "typescript", 
+        "next.js", "nextjs", "next js", "vue", "vue.js", "vuejs", "vue js", "vuex", "pinia",
+        "angular", "jquery", "express", "express.js", "expressjs", "axios", "material ui", "nuxt.js", "nuxt js", "vite"
+    },
+    "sql": {
+        "sql", "mysql", "mysql database", "mariadb", "postgres", "postgresql", "sqlite", 
+        "sql server", "microsoft sql server", "oracle", "mongodb", "nosql", "firebase", 
+        "redis", "graphql", "sequelize", "dbeaver", "prisma", "database"
+    },
+    "php": {
+        "php", "laravel", "laravel framework", "symfony", "codeigniter", "codeigniter 3", 
+        "wordpress", "katalon", "katalon studio", "cypress", "php native", "phpmyadmin", "xampp", "livewire"
+    },
+    "css": {
+        "css", "css3", "tailwind", "tailwindcss", "tailwind css", "bootstrap", "boostrap", 
+        "sass", "figma", "canva", "html", "html5", "html & css", "html/css", "material ui", "ui/ux", "ui/ux design", "uikit", "adobe xd"
+    },
+    "python": {
+        "python", "py", "pandas", "django", "flask", "jupyter", "fastapi", "tensorflow", "machine learning"
+    },
+    "java": {
+        "java", "spring", "spring boot", "springboot", "java spring boot", "kotlin", "android studio", 
+        "flutter", "dart", "mvvm", "swift", "android", "android sdk", "retrofit", "jetpack compose", 
+        "xcode", "swiftui", "clean architecture", "oop", "mvc", "microservices", "microservice"
+    },
+    "csharp": {
+        "c#", "dotnet", ".net", ".net core", "asp.net", "visual studio code", "vscode"
+    },
+    "cpp": {"c++", "c"},
+    "git": {
+        "git", "github", "gitlab", "jira", "trello", "notion", "draw.io", "clickup", "bitbucket", 
+        "confluence", "project management", "teamwork", "communication", "leadership", "time management", "public speaking"
+    },
+    "docker_devops": {
+        "docker", "aws", "linux", "jenkins", "nginx", "kubernetes", "ci/cd", "gcp", "google cloud platform", 
+        "rabbitmq", "fiber", "ubuntu", "windows", "apache", "mikrotik"
+    },
+    "office_tools": {
+        "excel", "microsoft office", "microsoft excel", "microsoft word", "ms. office", 
+        "powerpoint", "word", "adobe photoshop", "photoshop", "adobe illustrator", "power bi", "visio", "tableau"
+    },
+    "api_tools": {
+        "rest api", "restful api", "restful apis", "rest apis", "swagger", "jwt", "json", "websocket", "socket.io", "grpc", "apollo server", "apollo client"
+    },
+    "testing_tools": {
+        "selenium", "jmeter", "manual testing", "cypress", "katalon", "katalon studio", "appium"
+    },
+    "soft_skills": {
+        "problem solving", "teamwork", "communication", "leadership", "time management", "public speaking", "agile", "scrum", "sdlc"
+    },
+    "design_tools": {
+        "figma", "canva", "adobe photoshop", "adobe illustrator", "adobe xd", "ui/ux", "ui/ux design", "uikit", "draw.io"
+    }
+}
