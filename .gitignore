@@ -1,3 +1,5 @@
-venv
+**/venv
 submission.csv
 **.pyc
+**/.DS_Store
+.DS_Store
